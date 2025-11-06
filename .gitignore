@@ -57,3 +57,7 @@ typings/
 # dotenv environment variables file
 .env
 
+# Strava extractor files
+strava-config.json
+strava-activities/
+

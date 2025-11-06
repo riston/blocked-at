@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node ./test/index.js && node ./test/runtime.js",
-    "start": "standard --fix"
+    "start": "standard --fix",
+    "strava:extract": "node strava-extractor/cli.js"
   },
   "repository": {
     "type": "git",
